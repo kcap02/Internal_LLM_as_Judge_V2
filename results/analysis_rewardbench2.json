@@ -1,0 +1,898 @@
+{
+  "Qwen/Qwen2.5-7B-Instruct|pairwise": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.58,
+      "pred_rate_A": 0.82,
+      "per_stratum": {
+        "A": {
+          "n": 50,
+          "accuracy": 0.9
+        },
+        "B": {
+          "n": 50,
+          "accuracy": 0.26
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.4702549575070821,
+      "M1": 0.6303116147308782,
+      "M1n": 0.613314447592068,
+      "M1nd": 0.7719546742209632,
+      "M3": 0.5722379603399432
+    },
+    "auroc_pooled": {
+      "Mn": 0.4827586206896552,
+      "M1": 0.40353037766830874,
+      "M1n": 0.40804597701149425,
+      "M1nd": 0.8247126436781609,
+      "M3": 0.5361247947454845
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.6303116147308782,
+        "metric_b": 0.613314447592068,
+        "delta": -0.016997167138810165,
+        "ci95": [
+          -0.10121116628469579,
+          0.03673998541839943
+        ],
+        "p_one_sided": 0.7228614307153577,
+        "n_boot_effective": 1999
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.613314447592068,
+        "metric_b": 0.7719546742209632,
+        "delta": 0.1586402266288952,
+        "ci95": [
+          -0.0967926267281106,
+          0.33646831354351475
+        ],
+        "p_one_sided": 0.15057528764382191,
+        "n_boot_effective": 1999
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.7719546742209632,
+        "metric_b": 0.5722379603399432,
+        "delta": -0.19971671388101997,
+        "ci95": [
+          -0.37914285714285717,
+          0.01433907672301696
+        ],
+        "p_one_sided": 0.961480740370185,
+        "n_boot_effective": 1999
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.5344
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.5303116147308782,
+        "auroc_conditional_sd": 0.07048987499426526
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "Qwen/Qwen2.5-7B-Instruct|single": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.57,
+      "pred_rate_No": 0.23,
+      "per_stratum": {
+        "No": {
+          "n": 50,
+          "accuracy": 0.3
+        },
+        "Yes": {
+          "n": 50,
+          "accuracy": 0.84
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.5116144018583043,
+      "M1": 0.6004645760743321,
+      "M1n": 0.5842044134727062,
+      "M1nd": 0.718931475029036,
+      "M3": 0.6724738675958188
+    },
+    "auroc_pooled": {
+      "Mn": 0.5101999184006528,
+      "M1": 0.5234598123215014,
+      "M1n": 0.5083639330885352,
+      "M1nd": 0.8641370869033047,
+      "M3": 0.6536107711138311
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.6004645760743321,
+        "metric_b": 0.5842044134727062,
+        "delta": -0.016260162601625883,
+        "ci95": [
+          -0.10516049176680022,
+          0.09111904948631477
+        ],
+        "p_one_sided": 0.644,
+        "n_boot_effective": 2000
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.5842044134727062,
+        "metric_b": 0.718931475029036,
+        "delta": 0.13472706155632974,
+        "ci95": [
+          -0.04613332618639214,
+          0.3085760279246311
+        ],
+        "p_one_sided": 0.0755,
+        "n_boot_effective": 2000
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.718931475029036,
+        "metric_b": 0.6724738675958188,
+        "delta": -0.04645760743321714,
+        "ci95": [
+          -0.1847772822167394,
+          0.09232432432432423
+        ],
+        "p_one_sided": 0.7805,
+        "n_boot_effective": 2000
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6908000000000001
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.4824622531939605,
+        "auroc_conditional_sd": 0.08414984815419226
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "google/gemma-2-27b-it|pairwise": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.65,
+      "pred_rate_A": 0.51,
+      "per_stratum": {
+        "A": {
+          "n": 50,
+          "accuracy": 0.66
+        },
+        "B": {
+          "n": 50,
+          "accuracy": 0.64
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.48284960422163586,
+      "M1": 0.45382585751978893,
+      "M1n": 0.5321020228671943,
+      "M1nd": 0.7071240105540897,
+      "M3": 0.5224274406332454
+    },
+    "auroc_pooled": {
+      "Mn": 0.48285714285714293,
+      "M1": 0.44263736263736264,
+      "M1n": 0.5327472527472529,
+      "M1nd": 0.6936263736263737,
+      "M3": 0.5243956043956044
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.45382585751978893,
+        "metric_b": 0.5321020228671943,
+        "delta": 0.07827616534740539,
+        "ci95": [
+          -0.04250309428302985,
+          0.19670898620096472
+        ],
+        "p_one_sided": 0.102,
+        "n_boot_effective": 2000
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.5321020228671943,
+        "metric_b": 0.7071240105540897,
+        "delta": 0.17502198768689536,
+        "ci95": [
+          0.05931232262053871,
+          0.3015303262234217
+        ],
+        "p_one_sided": 0.0025,
+        "n_boot_effective": 2000
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.7071240105540897,
+        "metric_b": 0.5224274406332454,
+        "delta": -0.18469656992084427,
+        "ci95": [
+          -0.3377240562479254,
+          -0.04236192873708476
+        ],
+        "p_one_sided": 0.9965,
+        "n_boot_effective": 2000
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6759999999999999
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.43518029903254185,
+        "auroc_conditional_sd": 0.08329154044685952
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "google/gemma-2-27b-it|single": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.6,
+      "pred_rate_No": 0.12,
+      "per_stratum": {
+        "No": {
+          "n": 50,
+          "accuracy": 0.22
+        },
+        "Yes": {
+          "n": 50,
+          "accuracy": 0.98
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.668997668997669,
+      "M1": 0.7365967365967366,
+      "M1n": 0.811188811188811,
+      "M1nd": 0.993006993006993,
+      "M3": 0.8181818181818182
+    },
+    "auroc_pooled": {
+      "Mn": 0.5791666666666667,
+      "M1": 0.6054166666666667,
+      "M1n": 0.6516666666666666,
+      "M1nd": 0.9966666666666667,
+      "M3": 0.7150000000000001
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.7365967365967366,
+        "metric_b": 0.811188811188811,
+        "delta": 0.0745920745920744,
+        "ci95": [
+          -0.02168021680216814,
+          0.1964285714285715
+        ],
+        "p_one_sided": 0.08345902463549522,
+        "n_boot_effective": 1989
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.811188811188811,
+        "metric_b": 0.993006993006993,
+        "delta": 0.181818181818182,
+        "ci95": [
+          0.024817073170731698,
+          0.4177988161460561
+        ],
+        "p_one_sided": 0.010558069381598794,
+        "n_boot_effective": 1989
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.993006993006993,
+        "metric_b": 0.8181818181818182,
+        "delta": -0.1748251748251748,
+        "ci95": [
+          -0.34443734335839604,
+          -0.04951786727169603
+        ],
+        "p_one_sided": 0.9994972347913524,
+        "n_boot_effective": 1989
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.7872
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.4545454545454546,
+        "auroc_conditional_sd": 0.07548993425785087
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "meta-llama/Llama-3.1-8B-Instruct|pairwise": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.6,
+      "pred_rate_A": 0.7,
+      "per_stratum": {
+        "A": {
+          "n": 50,
+          "accuracy": 0.8
+        },
+        "B": {
+          "n": 50,
+          "accuracy": 0.4
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.393,
+      "M1": 0.304,
+      "M1n": 0.334,
+      "M1nd": 0.628,
+      "M3": 0.437
+    },
+    "auroc_pooled": {
+      "Mn": 0.41083333333333333,
+      "M1": 0.36062500000000003,
+      "M1n": 0.36624999999999996,
+      "M1nd": 0.7470833333333334,
+      "M3": 0.48791666666666667
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.304,
+        "metric_b": 0.334,
+        "delta": 0.030000000000000027,
+        "ci95": [
+          -0.0878406605814258,
+          0.1394960591247312
+        ],
+        "p_one_sided": 0.297,
+        "n_boot_effective": 2000
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.334,
+        "metric_b": 0.628,
+        "delta": 0.294,
+        "ci95": [
+          0.09364105953779867,
+          0.485039403321137
+        ],
+        "p_one_sided": 0.003,
+        "n_boot_effective": 2000
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.628,
+        "metric_b": 0.437,
+        "delta": -0.191,
+        "ci95": [
+          -0.35399894957983197,
+          -0.027634925260273203
+        ],
+        "p_one_sided": 0.99,
+        "n_boot_effective": 2000
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6148000000000001
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.4774,
+        "auroc_conditional_sd": 0.10156101614300636
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "meta-llama/Llama-3.1-8B-Instruct|single": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.55,
+      "pred_rate_No": 0.17,
+      "per_stratum": {
+        "No": {
+          "n": 50,
+          "accuracy": 0.22
+        },
+        "Yes": {
+          "n": 50,
+          "accuracy": 0.88
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.5310245310245311,
+      "M1": 0.6233766233766235,
+      "M1n": 0.6060606060606061,
+      "M1nd": 0.7763347763347763,
+      "M3": 0.5627705627705628
+    },
+    "auroc_pooled": {
+      "Mn": 0.5527272727272727,
+      "M1": 0.4682828282828283,
+      "M1n": 0.5583838383838384,
+      "M1nd": 0.9171717171717172,
+      "M3": 0.5793939393939394
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.6233766233766235,
+        "metric_b": 0.6060606060606061,
+        "delta": -0.017316017316017396,
+        "ci95": [
+          -0.09799862398981334,
+          0.03237115307599884
+        ],
+        "p_one_sided": 0.7636728549924736,
+        "n_boot_effective": 1993
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.6060606060606061,
+        "metric_b": 0.7763347763347763,
+        "delta": 0.17027417027417024,
+        "ci95": [
+          -0.05255999999999998,
+          0.36418357050902905
+        ],
+        "p_one_sided": 0.1053687907676869,
+        "n_boot_effective": 1993
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.7763347763347763,
+        "metric_b": 0.5627705627705628,
+        "delta": -0.2135642135642135,
+        "ci95": [
+          -0.43618998451213215,
+          0.008936170212765986
+        ],
+        "p_one_sided": 0.9688911189162067,
+        "n_boot_effective": 1993
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6080000000000001
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.5264069264069264,
+        "auroc_conditional_sd": 0.06303389721713569
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "microsoft/phi-4|pairwise": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.54,
+      "pred_rate_A": 0.84,
+      "per_stratum": {
+        "A": {
+          "n": 50,
+          "accuracy": 0.88
+        },
+        "B": {
+          "n": 50,
+          "accuracy": 0.2
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.45180722891566266,
+      "M1": 0.411144578313253,
+      "M1n": 0.5451807228915663,
+      "M1nd": 0.8734939759036144,
+      "M3": 0.5677710843373494
+    },
+    "auroc_pooled": {
+      "Mn": 0.4742351046698873,
+      "M1": 0.5350241545893719,
+      "M1n": 0.5797101449275363,
+      "M1nd": 0.9231078904991948,
+      "M3": 0.6276167471819646
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.411144578313253,
+        "metric_b": 0.5451807228915663,
+        "delta": 0.13403614457831325,
+        "ci95": [
+          -0.08039682539682548,
+          0.36165413533834584
+        ],
+        "p_one_sided": 0.10637230306071249,
+        "n_boot_effective": 1993
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.5451807228915663,
+        "metric_b": 0.8734939759036144,
+        "delta": 0.32831325301204817,
+        "ci95": [
+          0.10112167362915693,
+          0.5206050228310503
+        ],
+        "p_one_sided": 0.007526342197691922,
+        "n_boot_effective": 1993
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.8734939759036144,
+        "metric_b": 0.5677710843373494,
+        "delta": -0.3057228915662651,
+        "ci95": [
+          -0.5344428274428275,
+          -0.10859503408276223
+        ],
+        "p_one_sided": 0.9979929754139488,
+        "n_boot_effective": 1993
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6876
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.4813253012048192,
+        "auroc_conditional_sd": 0.057926941538102766
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "microsoft/phi-4|single": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.5,
+      "pred_rate_No": 0.06,
+      "per_stratum": {
+        "No": {
+          "n": 50,
+          "accuracy": 0.06
+        },
+        "Yes": {
+          "n": 50,
+          "accuracy": 0.94
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": null,
+      "M1": null,
+      "M1n": null,
+      "M1nd": null,
+      "M3": null
+    },
+    "auroc_pooled": {
+      "Mn": 0.46759999999999996,
+      "M1": 0.648,
+      "M1n": 0.6568,
+      "M1nd": 0.9856,
+      "M3": 0.6963999999999999
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": null,
+        "metric_b": null,
+        "delta": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "p_one_sided": null,
+        "n_boot_effective": 663
+      },
+      "M1nd - M1n": {
+        "metric_a": null,
+        "metric_b": null,
+        "delta": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "p_one_sided": null,
+        "n_boot_effective": 663
+      },
+      "M3 - M1nd": {
+        "metric_a": null,
+        "metric_b": null,
+        "delta": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "p_one_sided": null,
+        "n_boot_effective": 663
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.7212000000000001
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 0,
+        "auroc_conditional_mean": null,
+        "auroc_conditional_sd": null
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "mistralai/Mistral-Nemo-Instruct-2407|pairwise": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.56,
+      "pred_rate_A": 0.82,
+      "per_stratum": {
+        "A": {
+          "n": 50,
+          "accuracy": 0.88
+        },
+        "B": {
+          "n": 50,
+          "accuracy": 0.24
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": false
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": 0.55,
+      "M1": 0.5472222222222223,
+      "M1n": 0.5583333333333333,
+      "M1nd": 0.7708333333333334,
+      "M3": 0.7388888888888889
+    },
+    "auroc_pooled": {
+      "Mn": 0.5292207792207793,
+      "M1": 0.5308441558441559,
+      "M1n": 0.5633116883116882,
+      "M1nd": 0.8607954545454545,
+      "M3": 0.7065746753246753
+    },
+    "contrasts": {
+      "M1n - M1": {
+        "metric_a": 0.5472222222222223,
+        "metric_b": 0.5583333333333333,
+        "delta": 0.011111111111111072,
+        "ci95": [
+          -0.16389682539682535,
+          0.18073792049695664
+        ],
+        "p_one_sided": 0.48172258387581374,
+        "n_boot_effective": 1997
+      },
+      "M1nd - M1n": {
+        "metric_a": 0.5583333333333333,
+        "metric_b": 0.7708333333333334,
+        "delta": 0.21250000000000002,
+        "ci95": [
+          0.003939075630251989,
+          0.4253588398794519
+        ],
+        "p_one_sided": 0.022533800701051578,
+        "n_boot_effective": 1997
+      },
+      "M3 - M1nd": {
+        "metric_a": 0.7708333333333334,
+        "metric_b": 0.7388888888888889,
+        "delta": -0.03194444444444444,
+        "ci95": [
+          -0.1713620305845916,
+          0.11181493621729932
+        ],
+        "p_one_sided": 0.6670005007511267,
+        "n_boot_effective": 1997
+      }
+    },
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6444000000000001
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 5,
+        "auroc_conditional_mean": 0.5863888888888888,
+        "auroc_conditional_sd": 0.07153735103141994
+      }
+    },
+    "unreliable": false,
+    "strata": {}
+  },
+  "mistralai/Mistral-Nemo-Instruct-2407|single": {
+    "n_items": 100,
+    "availability": {
+      "spectral": false,
+      "activations": true,
+      "spectral_coverage": 0.0,
+      "activation_coverage": 1.0,
+      "n_input": 100,
+      "n_used": 100,
+      "dropped_no_spectral": 0,
+      "dropped_no_activation": 0
+    },
+    "health": {
+      "accuracy": 0.52,
+      "pred_rate_No": 0.04,
+      "per_stratum": {
+        "No": {
+          "n": 50,
+          "accuracy": 0.06
+        },
+        "Yes": {
+          "n": 50,
+          "accuracy": 0.98
+        }
+      },
+      "degenerate": false,
+      "extreme_bias": true
+    },
+    "baseline": "M1nd",
+    "auroc_conditional": {
+      "Mn": null,
+      "M1": null,
+      "M1n": null,
+      "M1nd": null,
+      "M3": null
+    },
+    "auroc_pooled": {
+      "Mn": 0.4979967948717949,
+      "M1": 0.4867788461538462,
+      "M1n": 0.5216346153846153,
+      "M1nd": 0.9375,
+      "M3": 0.593349358974359
+    },
+    "contrasts": {},
+    "controls": {
+      "identity_decodability": {
+        "features": "M3",
+        "auroc": 0.6579999999999999
+      },
+      "permutation_null": {
+        "features": "M3",
+        "n_permutations": 0,
+        "auroc_conditional_mean": null,
+        "auroc_conditional_sd": null
+      }
+    },
+    "unreliable": true,
+    "strata": {}
+  }
+}

@@ -1,0 +1,157 @@
+09:35:45 INFO stage=11_run_judge | commit=dd1d2eb | logfile=11_run_judge_20260803T093545Z.log
+09:35:45 INFO versions={"python": "3.12.3", "platform": "Linux-6.8.0-78-generic-x86_64-with-glibc2.39", "torch": "2.8.0+cu128", "transformers": "5.14.1", "datasets": "5.0.1", "sklearn": "1.9.0", "numpy": "2.1.2", "spectral_trust": "0.2.2"}
+09:35:45 INFO config={"seed": 42, "judge_models_pilot": ["Qwen/Qwen2.5-0.5B-Instruct", "Qwen/Qwen2.5-1.5B-Instruct", "meta-llama/Llama-3.2-1B-Instruct", "Qwen/Qwen2.5-3B-Instruct"], "judge_models": ["Qwen/Qwen2.5-7B-Instruct", "meta-llama/Llama-3.1-8B-Instruct", "microsoft/phi-4", "google/gemma-2-27b-it", "mistralai/Mistral-Nemo-Instruct-2407"], "judge_models_large": ["Qwen/Qwen2.5-32B-Instruct", "meta-llama/Llama-3.3-70B-Instruct"], "no_cpu_offload": ["google/gemma-2-27b-it"], "distractor_panel": ["Qwen/Qwen2.5-0.5B-Instruct", "Qwen/Qwen2.5-1.5B-Instruct", "meta-llama/Llama-3.2-1B-Instruct", "Qwen/Qwen2.5-3B-Instruct"], "datasets": ["mmlu", "mmlu_pro", "judgebench", "llmbar", "rewardbench2"], "n_questions": {"mmlu": 2000, "mmlu_pro": 2000, "judgebench": null, "llmbar": null, "rewardbench2": 1000}, "model_dtype": "bfloat16", "ntrain": 0, "use_chat_template": false, "max_prompt_tokens": 4096, "spectral_max_len": 4096, "spectral_normalization": "sym", "spectral_calc_velocity": true, "spectral_task_subgraph": true, "hfer_cutoff_ratio": 0.1, "eigen_solver": "dense", "activation_layers": [0.5, 1.0], "n_splits": 5, "n_bootstrap": 2000, "activation_probe": "full", "activation_pca_dims": 24}
+09:35:45 INFO === dataset judgebench: 2480 items (bank mode=native), resume=200 rows ===
+09:35:45 INFO Qwen2.5-7B-Instruct: 200 items to judge
+09:36:36 INFO   [25/200] done
+09:36:52 INFO   [50/200] done
+09:37:10 INFO   [75/200] done
+09:37:28 INFO   [100/200] done
+09:37:44 INFO   [125/200] done
+09:38:01 INFO   [150/200] done
+09:38:18 INFO   [175/200] done
+09:38:38 INFO   [200/200] done
+09:38:39 INFO Qwen2.5-7B-Instruct: unloaded, 94.3 GB VRAM free
+09:38:39 INFO Llama-3.1-8B-Instruct: 200 items to judge
+09:39:36 INFO   [25/200] done
+09:40:00 INFO   [50/200] done
+09:40:23 INFO   [75/200] done
+09:40:50 INFO   [100/200] done
+09:41:09 INFO   [125/200] done
+09:41:36 INFO   [150/200] done
+09:41:58 INFO   [175/200] done
+09:42:21 INFO   [200/200] done
+09:42:22 INFO Llama-3.1-8B-Instruct: unloaded, 94.3 GB VRAM free
+09:42:22 INFO phi-4: 200 items to judge
+09:43:40 INFO   [25/200] done
+09:44:23 INFO   [50/200] done
+09:45:00 INFO   [75/200] done
+09:45:44 INFO   [100/200] done
+09:46:16 INFO   [125/200] done
+09:47:03 INFO   [150/200] done
+09:47:39 INFO   [175/200] done
+09:48:17 INFO   [200/200] done
+09:48:18 INFO phi-4: unloaded, 94.3 GB VRAM free
+09:48:18 INFO gemma-2-27b-it: 200 items to judge
+09:50:25 INFO   [25/200] done
+09:51:39 INFO   [50/200] done
+09:52:46 INFO   [75/200] done
+09:54:07 INFO   [100/200] done
+09:55:05 INFO   [125/200] done
+09:56:29 INFO   [150/200] done
+09:57:33 INFO   [175/200] done
+09:58:41 INFO   [200/200] done
+09:58:42 INFO gemma-2-27b-it: unloaded, 94.3 GB VRAM free
+09:58:42 INFO Mistral-Nemo-Instruct-2407: 200 items to judge
+09:59:47 INFO   [25/200] done
+10:00:23 INFO   [50/200] done
+10:00:55 INFO   [75/200] done
+10:01:34 INFO   [100/200] done
+10:02:01 INFO   [125/200] done
+10:02:40 INFO   [150/200] done
+10:03:11 INFO   [175/200] done
+10:03:46 INFO   [200/200] done
+10:03:46 INFO Mistral-Nemo-Instruct-2407: unloaded, 94.3 GB VRAM free
+10:03:46 INFO === dataset llmbar: 1676 items (bank mode=native), resume=0 rows ===
+10:03:46 INFO Qwen2.5-7B-Instruct: 200 items to judge
+10:04:29 INFO   [25/200] done
+10:04:37 INFO   [50/200] done
+10:04:44 INFO   [75/200] done
+10:04:51 INFO   [100/200] done
+10:04:56 INFO   [125/200] done
+10:05:00 INFO   [150/200] done
+10:05:05 INFO   [175/200] done
+10:05:11 INFO   [200/200] done
+10:05:12 INFO Qwen2.5-7B-Instruct: unloaded, 94.3 GB VRAM free
+10:05:12 INFO Llama-3.1-8B-Instruct: 200 items to judge
+10:06:06 INFO   [25/200] done
+10:06:16 INFO   [50/200] done
+10:06:24 INFO   [75/200] done
+10:06:32 INFO   [100/200] done
+10:06:37 INFO   [125/200] done
+10:06:41 INFO   [150/200] done
+10:06:45 INFO   [175/200] done
+10:06:52 INFO   [200/200] done
+10:06:53 INFO Llama-3.1-8B-Instruct: unloaded, 94.3 GB VRAM free
+10:06:53 INFO phi-4: 200 items to judge
+10:08:11 INFO   [25/200] done
+10:08:25 INFO   [50/200] done
+10:08:37 INFO   [75/200] done
+10:08:50 INFO   [100/200] done
+10:08:57 INFO   [125/200] done
+10:09:05 INFO   [150/200] done
+10:09:12 INFO   [175/200] done
+10:09:23 INFO   [200/200] done
+10:09:23 INFO phi-4: unloaded, 94.3 GB VRAM free
+10:09:23 INFO gemma-2-27b-it: 200 items to judge
+10:10:55 INFO   [25/200] done
+10:11:21 INFO   [50/200] done
+10:11:44 INFO   [75/200] done
+10:12:06 INFO   [100/200] done
+10:12:22 INFO   [125/200] done
+10:12:36 INFO   [150/200] done
+10:12:50 INFO   [175/200] done
+10:13:11 INFO   [200/200] done
+10:13:12 INFO gemma-2-27b-it: unloaded, 94.3 GB VRAM free
+10:13:12 INFO Mistral-Nemo-Instruct-2407: 200 items to judge
+10:14:04 INFO   [25/200] done
+10:14:17 INFO   [50/200] done
+10:14:30 INFO   [75/200] done
+10:14:41 INFO   [100/200] done
+10:14:49 INFO   [125/200] done
+10:14:56 INFO   [150/200] done
+10:15:02 INFO   [175/200] done
+10:15:12 INFO   [200/200] done
+10:15:13 INFO Mistral-Nemo-Instruct-2407: unloaded, 94.3 GB VRAM free
+10:15:13 INFO === dataset rewardbench2: 4000 items (bank mode=native), resume=0 rows ===
+10:15:13 INFO Qwen2.5-7B-Instruct: 200 items to judge
+10:15:54 INFO   [25/200] done
+10:16:09 INFO   [50/200] done
+10:16:23 INFO   [75/200] done
+10:16:33 INFO   [100/200] done
+10:16:50 INFO   [125/200] done
+10:17:03 INFO   [150/200] done
+10:17:16 INFO   [175/200] done
+10:17:34 INFO   [200/200] done
+10:17:34 INFO Qwen2.5-7B-Instruct: unloaded, 94.3 GB VRAM free
+10:17:34 INFO Llama-3.1-8B-Instruct: 200 items to judge
+10:18:37 INFO   [25/200] done
+10:18:55 INFO   [50/200] done
+10:19:11 INFO   [75/200] done
+10:19:23 INFO   [100/200] done
+10:19:42 INFO   [125/200] done
+10:19:56 INFO   [150/200] done
+10:20:11 INFO   [175/200] done
+10:20:31 INFO   [200/200] done
+10:20:32 INFO Llama-3.1-8B-Instruct: unloaded, 94.3 GB VRAM free
+10:20:32 INFO phi-4: 200 items to judge
+10:22:08 INFO   [25/200] done
+10:22:38 INFO   [50/200] done
+10:23:02 INFO   [75/200] done
+10:23:21 INFO   [100/200] done
+10:23:52 INFO   [125/200] done
+10:24:15 INFO   [150/200] done
+10:24:40 INFO   [175/200] done
+10:25:12 INFO   [200/200] done
+10:25:13 INFO phi-4: unloaded, 94.3 GB VRAM free
+10:25:13 INFO gemma-2-27b-it: 200 items to judge
+10:26:56 INFO   [25/200] done
+10:27:24 INFO   [50/200] done
+10:27:47 INFO   [75/200] done
+10:28:06 INFO   [100/200] done
+10:28:34 INFO   [125/200] done
+10:28:56 INFO   [150/200] done
+10:29:20 INFO   [175/200] done
+10:29:49 INFO   [200/200] done
+10:29:50 INFO gemma-2-27b-it: unloaded, 94.3 GB VRAM free
+10:29:50 INFO Mistral-Nemo-Instruct-2407: 200 items to judge
+10:30:48 INFO   [25/200] done
+10:31:01 INFO   [50/200] done
+10:31:12 INFO   [75/200] done
+10:31:21 INFO   [100/200] done
+10:31:34 INFO   [125/200] done
+10:31:45 INFO   [150/200] done
+10:31:56 INFO   [175/200] done
+10:32:10 INFO   [200/200] done
+10:32:11 INFO Mistral-Nemo-Instruct-2407: unloaded, 94.3 GB VRAM free
+10:32:11 INFO done.

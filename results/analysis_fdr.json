@@ -1,0 +1,55 @@
+{
+  "n_contrasts": 65,
+  "n_survive": 7,
+  "survivors": [
+    {
+      "dataset": "judgebench",
+      "key": "google/gemma-2-27b-it|pairwise",
+      "contrast": "M1nd - M1n",
+      "delta": 0.1206457094307562,
+      "p": 0.005
+    },
+    {
+      "dataset": "llmbar",
+      "key": "Qwen/Qwen2.5-7B-Instruct|single",
+      "contrast": "M1nd - M1n",
+      "delta": 0.18223866790009258,
+      "p": 0.002
+    },
+    {
+      "dataset": "llmbar",
+      "key": "google/gemma-2-27b-it|single",
+      "contrast": "M1nd - M1n",
+      "delta": 0.3006993006993006,
+      "p": 0.0005
+    },
+    {
+      "dataset": "llmbar",
+      "key": "meta-llama/Llama-3.1-8B-Instruct|single",
+      "contrast": "M1nd - M1n",
+      "delta": 0.23981900452488691,
+      "p": 0.0004997501249375312
+    },
+    {
+      "dataset": "llmbar",
+      "key": "mistralai/Mistral-Nemo-Instruct-2407|single",
+      "contrast": "M1nd - M1n",
+      "delta": 0.24773139745916517,
+      "p": 0.0004997501249375312
+    },
+    {
+      "dataset": "rewardbench2",
+      "key": "google/gemma-2-27b-it|pairwise",
+      "contrast": "M1nd - M1n",
+      "delta": 0.17502198768689536,
+      "p": 0.0025
+    },
+    {
+      "dataset": "rewardbench2",
+      "key": "meta-llama/Llama-3.1-8B-Instruct|pairwise",
+      "contrast": "M1nd - M1n",
+      "delta": 0.294,
+      "p": 0.003
+    }
+  ]
+}
